@@ -1,3 +1,3 @@
-  1. fadsfadsfads
-  2. asdfasdfasdf
-  3. asdfasdf
+1. *   1. fadsfadsfads
+1. *   2. asdfasdfasdf
+1. *   3. asdfasdf
